@@ -16,6 +16,8 @@ The desired infrastructure should be easily deployable and usable on laptap as w
 * Spark 1.5.2
 * Yarn cluster manager 2.7.1
 * Zeppelin v0.5.6 (optional)
+* Ambari 2.2
+* SPARK HANA VORA for AMBARI 1.2
 
 ####2.2 OS toolset
 * Docker 1.9 with UBUNTU 15.10 base, to host the infrastructure on a laptop (Linux, Windows and Apple OS supported). Should be flawlessly deployable also on AWS and GCP that both support Docker.
