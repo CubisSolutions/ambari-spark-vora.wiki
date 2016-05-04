@@ -1,1 +1,1 @@
-[**Cubis Solutions BVBA**](http://www.cubis.be) | Leuvensesteenweg 613| 1930 Zaventem |Belgium |Telefoon: 02/751.77.97 | Fax: 02/757.90.61 | info@cubis.be
+![Cubis](http://www.cubis.be/images/uploads/jobs/small-cubis.png)[**Cubis Solutions BVBA**](http://www.cubis.be) | Leuvensesteenweg 613| 1930 Zaventem | Belgium |Telefoon: 02/751.77.97 | Fax: 02/757.90.61 | info@cubis.be
