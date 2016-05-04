@@ -1,2 +1,2 @@
-#HADOOP - SAP HANA integration [@Cubis](http://www.cubis.be/)
+##HADOOP - SAP HANA integration [@Cubis](http://www.cubis.be/)
 
