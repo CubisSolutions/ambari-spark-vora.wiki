@@ -5,6 +5,8 @@ On the project we will work to deliver a version. The content will be described 
 Example delivery issue:
 [[images/Issue1.png]]
 
+Example of the milestones:
+[[images/milestones.png]]
 
 ##1 Clone the repository to a local drive
 
