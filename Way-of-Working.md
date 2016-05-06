@@ -55,6 +55,15 @@ The branch can be pushed to the central repository using:
 ```
 git push origin pdp-3
 ```
+The branch is now visible on the central repository:
+[[images/pullreq.png]]
+
+To integrate the changes in the master a pull request needs to be created after which the request can be discussed and/or finally merged in the master.
+
+[[images/createpull.png]]
+
+[[images/mergepull.png]]
+
 
 
 
