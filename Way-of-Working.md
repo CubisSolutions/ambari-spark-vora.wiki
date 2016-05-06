@@ -6,14 +6,62 @@ On the project we will work to deliver a version. The content will be described 
 
 ##1 Clone the repository to a local drive
 
-`git clone https://github.com/CubisSolutions/ambari-spark-vora.git`
-
+```
+git clone https://github.com/CubisSolutions/ambari-spark-vora.git`
+```
 ##2 Feature/Issue realisation
 
 When starting the realisation of an issue:
 
 Make sure to be on the master:
 
-`git checkout master`
-`git pull origin master`
+```
+git checkout master
+git pull origin master
+```
+Create a feature/issue branch to start implementation/development of the issue with following convention:
+- Owner initials
+- issue Number
+seperated by a "-"
+
+
+```
+git checkout -b pdp-3
+```
+New files can be added to the branch or existing files can be changed:
+
+```
+git add 
+```
+
+Commit your changes to the branch using a useful messages:
+
+```
+git commit 'message'
+```
+
+You can bring your branch up-to-date with changes to the master repository:
+```
+git checkout master
+git rebase origin/master
+```
+
+The branch can be pushed to the central repository using:
+
+```
+git push origin pdp-3
+```
+
+
+
+##Appendix
+
+Configure local git to reference your github account:
+
+```
+git config --global user.email user.name@cubis.be
+```
+
+
+
 
