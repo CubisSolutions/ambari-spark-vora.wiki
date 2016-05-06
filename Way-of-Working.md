@@ -3,7 +3,7 @@
 On the project we will work to deliver a version. The content will be described in a issue marked by the "Requirement List" label ([#1](../issues/1)). Different deliverables are listed through means of a check-box. Every deliverable will be represented by a milestone that gets assigned a due date. ([m1](../milestones/Document way of working in Wiki)). Every milestone gets assigned to a responsible. The goal is to split the milestone in a set of issues with "Feature" labelled. Each feature should be easily deliverable.
 
 Example delivery issue:
-![Issue example](https://github.com/CubisSolutions/ambari-spark-vora/blob/master/wiki/pictures/Issue1.png)
+[[images/Issue1.png]]
 
 
 ##1 Clone the repository to a local drive
