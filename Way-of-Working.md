@@ -60,11 +60,11 @@ The branch is now visible on the central repository:
 
 To integrate the changes in the master a pull request needs to be created after which the request can be discussed and/or finally merged in the master.
 
+Creation of the pull request for integration with the master:
 [[images/createpull.png]]
 
+Integrating the pull with the master, possible to have discussion before integration.
 [[images/mergepull.png]]
-
-
 
 
 ##Appendix
