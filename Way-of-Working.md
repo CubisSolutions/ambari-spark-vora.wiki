@@ -32,6 +32,9 @@ seperated by a "-"
 ```
 git checkout -b pdp-3
 ```
+
+Assign "In Progress" label on issues you are currently working on.
+
 New files can be added to the branch or existing files can be changed:
 
 ```
@@ -43,6 +46,7 @@ Commit your changes to the branch using a useful messages:
 ```
 git commit 'message'
 ```
+You can use 'closes #_iNbr_' in the message body. The issue will automatically be closed as soon as the issue branch is merged into the master.
 
 You can bring your branch up-to-date with changes to the master repository:
 ```
