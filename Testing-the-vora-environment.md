@@ -30,9 +30,18 @@ val testsql = """
   USING com.sap.spark.vora
   OPTIONS (
   tablename "table001",
-  paths "/user/vora/test.csv"
+  paths "/user/vora/test.csv",
+  hosts "ambarim.cubis",
+  zkurls "ambaria1.cubis,ambaria2.cubis,ambaris.cubis:2181",
+  nameNodeUrl "ambarim.cubis:8020"
 )"""
 vc.sql(testsql)
 vc.sql("show tables").show
 vc.sql("SELECT * FROM table001").show
 ```
+
+This will read the test.csv file from the hdfs storage in the /user/vora directory. The file was already preloaded and available there.
+
+[[images/sparkshellresult.png]]
+
+
