@@ -44,4 +44,13 @@ This will read the test.csv file from the hdfs storage in the /user/vora directo
 
 [[images/sparkshellresult.png]]
 
-Zeppelin notebook is installed as a component on the virtual environment and can be used to execute scala code on the vora script engine.
+Zeppelin notebook is installed as a component on the virtual environment and can be used to execute scala code on the vora script engine. It's more userfriendly and can be started in a webgui. The green bullet shows the zeppelin sever can access the spark/yarn environment and is able to run spark/vora scripts
+
+[[images/zep1.png]]
+
+When you create a new note. The zeppelin Notbook with integrated interpreter is started. The vora interpreter is available through %vora interpreter tag. Also %spark (spark scala), %pyspark (python spark), %sql (spark sql) can be used as tags in a zeppelin script block. Code entered in the script block will be interpreted in accordance to the tag. Entered code can be run against the enterpreter and the result is captured back in the notebook. It also allow to integrate markup (%md), javascript (%js), ... to create completely customized notebook and analysis story.
+
+[[images/zep2.png]]
+
+
+
