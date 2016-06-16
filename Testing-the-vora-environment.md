@@ -44,4 +44,4 @@ This will read the test.csv file from the hdfs storage in the /user/vora directo
 
 [[images/sparkshellresult.png]]
 
-
+Zeppelin notebook is installed as a component on the virtual environment and can be used to execute scala code on the vora script engine.
