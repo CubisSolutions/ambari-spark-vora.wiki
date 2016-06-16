@@ -8,7 +8,7 @@ Since the GA of SAP HANA VORA, we at Cubis decided to start looking how we can i
 
 ###2. Infrastructure
 
-The desired infrastructure should be easily deployable and usable on laptap as well as on Cloud infrastructure like ACS or GCP. But the initial focus is to have it running on a laptop
+The desired infrastructure should be easily deployable and usable on laptap as well as on Cloud infrastructure like AWS or GCP. But the initial focus is to have it running on a laptop
 
 ####2.1 Required Components (steered by SAP HANA VORA)
 * HDFS 2.7.1
